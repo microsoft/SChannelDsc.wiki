@@ -7,6 +7,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 ### Getting started
 
 To get started, download SChannelDsc from the [PowerShell Gallery](http://www.powershellgallery.com/packages/SChannelDsc/) and then unzip it to one of your PowerShell modules folders (such as $env:ProgramFiles\WindowsPowerShell\Modules).
+
 To install from the PowerShell gallery using PowerShellGet (in PowerShell 5.0), run the following command:
 
     Find-Module -Name SChannelDsc -Repository PSGallery | Install-Module
