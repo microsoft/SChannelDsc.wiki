@@ -27,7 +27,7 @@ It is strongly recommended that PowerShell 5.0 (or above) is used, however, as i
 
 The SChannelDsc module includes the following DSC resources
 
-- [Cipher](Chiper)
+- [Cipher](Cipher)
 - [CipherSuites](CipherSuites)
 - [Hash](Hash)
 - [Key Exchange Algorithm](KeyExchangeAlgorithm)
